@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import sys
 
-current_key = None
+current_key = None #القسم الحالي
 total = 0
 
 for line in sys.stdin:
